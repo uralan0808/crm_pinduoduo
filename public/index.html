@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявки · Pinduoduo CRM</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="logo" aria-hidden="true">P</span><div>Pinduoduo<small>ОПЕРАЦИИ</small></div></div>
+    <nav aria-label="Разделы CRM">
+      <button data-view="orders"><span aria-hidden="true">▤</span> Заявки</button>
+      <button data-view="customers"><span aria-hidden="true">♙</span> Клиенты</button>
+      <button data-view="payments"><span aria-hidden="true">▣</span> Разрешения на оплату</button>
+    </nav>
+    <div class="sidebar-footer"><span class="avatar">А</span> Администратор</div>
+  </aside>
+  <main>
+    <header class="topbar"><span>Рабочее пространство <b>/</b> <strong id="breadcrumb">Заявки</strong></span>
+      <button class="button" id="refresh">Обновить</button></header>
+    <section class="content">
+      <h1 id="heading">Заявки</h1>
+      <p class="subtitle" id="description">Управляйте заказами, поступившими из Telegram.</p>
+      <div id="metrics" class="metrics"></div>
+      <section class="panel" aria-labelledby="list-title">
+        <div class="panel-header"><div><h2 id="list-title">Все заявки</h2><p id="count"></p></div>
+          <div class="filters">
+            <input id="search" type="search" aria-label="Поиск" placeholder="Поиск">
+            <select id="filter" aria-label="Статус заявки"><option value="">Все статусы</option></select>
+          </div>
+        </div>
+        <div id="notice" role="status"></div>
+        <div class="table-wrap" id="results"></div>
+      </section>
+    </section>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <header><h2 id="detail-title"></h2><form method="dialog"><button class="button" aria-label="Закрыть">×</button></form></header>
+    <div id="detail-body"></div>
+  </dialog>
+</body>
+</html>
